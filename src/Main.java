@@ -43,7 +43,7 @@ public class Main {
                 }
                 }while(name.charAt(0) != '0');
 
-                System.out.println(receita);
+                System.out.println();
                 break;
         }
 

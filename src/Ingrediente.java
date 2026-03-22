@@ -10,7 +10,7 @@ public class Ingrediente {
         Quantity = quantity;
     }
 
-    private double Value;
+    private double Value = (Price/TotalQuantity) * Quantity;
 
     public double getValue() {
         return Value;
