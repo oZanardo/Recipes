@@ -1,3 +1,5 @@
+import javax.lang.model.element.Name;
+
 public class Ingrediente {
     private String Name;
     private float Price;
@@ -10,9 +12,13 @@ public class Ingrediente {
         Quantity = quantity;
     }
 
-    private double Value = (Price/TotalQuantity) * Quantity;
+    private double Value = (TotalQuantity/Price) * Quantity;
 
     public double getValue() {
         return Value;
     }
+    public String getName(){return Name;}
+
+
 }
+
