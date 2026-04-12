@@ -13,13 +13,13 @@ public class Main {
         outra opção dar a opção de usar os mesmos ingredientes*/
 
         //menu
-//        System.out.print("Bem vindo a calculadora de custo de ingredientes e tabela nutricional\n" +
-//                "Selecione uma opção para começar o programa :\n" +
-//                "1.fazer o calculo de custo de uma receita\n" +
-//                "2.fazer o calculo da tabela nutricional de uma receita\n" +
-//                "3.sair\n");
-//        temp = input.nextInt();
-temp=1;
+        System.out.print("Bem vindo a calculadora de custo de ingredientes e tabela nutricional\n" +
+                "Selecione uma opção para começar o programa :\n" +
+                "1.fazer o calculo de custo de uma receita\n" +
+                "2.fazer o calculo da tabela nutricional de uma receita\n" +
+                "3.sair\n");
+        temp = input.nextInt();
+//temp=1;
 
         switch (temp){
             case 1:
